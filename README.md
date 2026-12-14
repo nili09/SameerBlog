@@ -24,3 +24,6 @@ npm run build   # outputs dist/
 
 ## Deploy (Cloudflare Workers)
 The site deploys as a Worker with static assets (`wrangler.jsonc`). It serves `dist/`, including `_redirects` and `_headers`, and runs the Worker only for `/api/*`. `npx wrangler deploy` builds the site first through `build.command`, so the Cloudflare Git integration needs no separate build command. The `name` in `wrangler.jsonc` must match the Worker's name in the Cloudflare dashboard.
+
+### Automatic deploys
+`.github/workflows/deploy.yml` builds and deploys on every push to `main` (and can be run by hand from the Actions tab). It needs two repository secrets: `CLOUDFLARE_API_TOKEN` (a token made from the "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`.
