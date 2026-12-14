@@ -17,7 +17,7 @@ const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export function inline(md: string): string {
-  let s = esc(md.trim());
+  let s = esc(md.replace(/&nbsp;|\u00a0/g, ' ').replace(/&amp;/g, '&').replace(/\ufeff/g, '').trim());
   s = s.replace(/\[([^\]]*)\]\(([^)]*)\)/g, (_m, t, u) => {
     u = u.trim();
     if (!u || /\s/.test(u) || !/^(https?:|\/|#|mailto:)/.test(u)) return t;
@@ -25,17 +25,23 @@ export function inline(md: string): string {
     const href = u.replace(/^https?:\/\/(www\.)?sam33r\.com\/home\//, '/writing/');
     return t.trim() ? `<a href="${href}"${ext ? ' rel="noopener" target="_blank"' : ''}>${t}</a>` : '';
   });
+  s = s.replace(/\*\*\*([^*]+?)\*\*\*/g, '<strong><em>$1</em></strong>');
   s = s.replace(/\*\*([^*]+?)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, '$1<em>$2</em>');
+  s = s.replace(/\*{2,3}/g, ''); // markers orphaned when a sentence was lifted out
+  s = s.replace(/^#{1,6}\s+/, '');
   return s.replace(/\s+/g, ' ');
 }
 
 export const plain = (md: string) =>
-  md.replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+  md.replace(/&nbsp;|\u00a0/g, ' ').replace(/&amp;/g, '&').replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/[*_`]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
+
+const decode = (s: string) =>
+  s.replace(/&nbsp;|\u00a0/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&rsquo;/g, '’').replace(/\ufeff/g, '').replace(/\s+/g, ' ').trim();
 
 const SPLIT = /(?<=[.!?…”"’])\s+(?=[A-Z“"‘'(0-9])/;
 const ABBR = /\b(Mr|Mrs|Ms|Dr|St|vs|etc|e\.g|i\.e|Inc|Ltd|Co|No|U\.S)\.$/;
@@ -70,12 +76,12 @@ function tokenize(md: string): Raw[] {
   const chunks = md.replace(/\r/g, '').split(/\n{2,}/).map((c) => c.trim()).filter(Boolean);
   const out: Raw[] = [];
   for (const c of chunks) {
-    const h = c.match(/^(#{1,6})\s+(.*)$/s);
-    if (h) { if (plain(h[2])) out.push({ t: 'h', level: h[1].length, md: h[2] }); continue; }
+    const h = c.match(/^(#{1,6})(?:\s+(.*))?$/s);
+    if (h) { if (plain(h[2] ?? '')) out.push({ t: 'h', level: h[1].length, md: h[2] }); continue; }
     if (/^---+$/.test(c)) { out.push({ t: 'hr' }); continue; }
     const imgs = [...c.matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)];
     if (imgs.length) {
-      for (const m of imgs) out.push({ t: 'img', src: m[2], alt: m[1] });
+      for (const m of imgs) out.push({ t: 'img', src: m[2], alt: decode(m[1]) });
       const rest = c.replace(/!\[[^\]]*\]\([^)]*\)/g, '').trim();
       if (plain(rest)) out.push({ t: 'p', md: rest });
       continue;
@@ -96,7 +102,14 @@ function tokenize(md: string): Raw[] {
     }
     out.push({ t: 'p', md: lines.join(' ').replace(/\s{2,}/g, ' ') });
   }
-  return out;
+  // lists written with blank lines between items arrive as separate chunks
+  const merged: Raw[] = [];
+  for (const r of out) {
+    const prev = merged[merged.length - 1];
+    if (r.t === 'li' && prev && prev.t === 'li' && prev.ordered === r.ordered) prev.items.push(...r.items);
+    else merged.push(r);
+  }
+  return merged;
 }
 
 // Splits a statement so its turn, the part that lands, is set in Regular.

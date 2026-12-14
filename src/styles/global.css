@@ -83,6 +83,7 @@ img { max-width: 100%; display: block }
 .chapter { min-height: 80svh; display: grid; align-content: center; border-top: 1px solid var(--rule) }
 .chapter span { font-size: 13px }
 .chapter h2 { font-weight: 100; font-size: clamp(40px, 7vw, 112px); letter-spacing: -.04em; line-height: 1.02; margin: 16px 0 0; max-width: 16ch; text-wrap: balance }
+.chapter.long h2 { font-size: clamp(30px, 4.4vw, 64px); max-width: 22ch; line-height: 1.1 }
 .subhead { max-width: 620px; margin: 0 auto; padding: 14vh var(--gut) 0; font-weight: 400; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.3; letter-spacing: -.01em }
 .subhead + .prose { padding-top: 32px }
 .fig { padding: 12vh 0 }
@@ -91,10 +92,15 @@ img { max-width: 100%; display: block }
 .fig figcaption { margin-top: 16px; font-size: 13px; color: var(--mute) }
 .list-block { max-width: 760px; margin: 0 auto; padding: 12vh var(--gut); list-style: none; counter-reset: i }
 .list-block.bullets li::before { content: '—' }
-.list-block li { font-weight: 200; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.45; padding: 24px 0; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 56px minmax(0, 1fr); counter-increment: i }
-.list-block li::before { content: counter(i, decimal-leading-zero); font-size: 13px; color: var(--mute); font-weight: 400; padding-top: .5em }
+.list-block li { position: relative; font-weight: 200; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.45; padding: 24px 0 24px 56px; border-top: 1px solid var(--rule); counter-increment: i }
+.list-block li::before { content: counter(i, decimal-leading-zero); position: absolute; left: 0; top: 24px; font-size: 13px; color: var(--mute); font-weight: 400; line-height: calc(clamp(19px, 1.8vw, 24px) * 1.45) }
+.list-block.bullets li::before { content: '—' }
+.list-block.long li { font-weight: 400; font-size: clamp(17px, 1.25vw, 19px); line-height: 1.7 }
+.list-block.long li::before { line-height: calc(clamp(17px, 1.25vw, 19px) * 1.7) }
 .list-block li:last-child { border-bottom: 1px solid var(--rule) }
 .list-block strong { font-weight: 400 }
+.list-block.long li { color: light-dark(#3a3a3a, #b8b8b8) }
+.list-block.long strong { color: var(--ink) }
 .hr { height: 30vh }
 .next { min-height: 100svh; display: grid; align-content: center; border-top: 1px solid var(--rule) }
 .next b { display: block; font-weight: 100; font-size: clamp(40px, 7vw, 112px); line-height: 1.02; letter-spacing: -.035em; max-width: 16ch; margin-top: 24px; text-wrap: balance }

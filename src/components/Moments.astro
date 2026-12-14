@@ -2,6 +2,8 @@
 import type { Block } from '../lib/compose';
 interface Props { blocks: Block[] }
 const { blocks } = Astro.props;
+// Squarespace filled alt text with file names; only real descriptions become captions
+const caption = (alt: string) => !!alt && !/\.(png|jpe?g|gif|webp)$/i.test(alt) && !/^(image[- ]asset|screen ?shot|picture\d|untitled|download)/i.test(alt);
 ---
 {blocks.map((b) => {
   switch (b.kind) {
@@ -12,13 +14,13 @@ const { blocks } = Astro.props;
     case 'quote':
       return <div class="quote wrap"><blockquote class="r"><span set:html={b.html} />{b.cite && <cite>{b.cite}</cite>}</blockquote></div>;
     case 'chapter':
-      return <section class="chapter wrap"><span class="r">Part {b.n}</span><h2 class="r">{b.title}</h2></section>;
+      return <section class:list={['chapter wrap', b.title.length > 60 && 'long']}><span class="r">Part {b.n}</span><h2 class="r">{b.title}</h2></section>;
     case 'sub':
       return <h3 class="subhead r" set:html={b.html} />;
     case 'figure':
-      return <figure class="fig wrap"><img src={b.src} alt={b.alt} loading="lazy" decoding="async" />{b.alt && <figcaption>{b.alt}</figcaption>}</figure>;
+      return <figure class="fig wrap"><img src={b.src} alt={b.alt} loading="lazy" decoding="async" />{caption(b.alt) && <figcaption>{b.alt}</figcaption>}</figure>;
     case 'list':
-      return <ol class:list={['list-block', !b.ordered && 'bullets']} start={b.start} style={`counter-reset:i ${b.start - 1}`}>{b.items.map((i) => <li class="r" set:html={i} />)}</ol>;
+      return <ol class:list={['list-block', !b.ordered && 'bullets', b.items.some((i) => i.replace(/<[^>]+>/g, '').length > 140) && 'long']} start={b.start} style={`counter-reset:i ${b.start - 1}`}>{b.items.map((i) => <li class="r" set:html={i} />)}</ol>;
     case 'rule':
       return <div class="hr" aria-hidden="true" />;
   }
