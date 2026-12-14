@@ -126,3 +126,17 @@ img { max-width: 100%; display: block }
   .r, .w .wd { opacity: 1 !important; transform: none !important }
   .statement, .quote, .chapter, .essay-open { min-height: 0; padding: 24px 0 }
 }
+
+/* contact form */
+.contact { padding-bottom: 24vh }
+.form { display: grid; gap: 48px; max-width: 760px }
+.form label { display: grid; gap: 12px }
+.form label span { font-size: 13px }
+.form input, .form textarea { font: 200 clamp(22px, 2.4vw, 32px)/1.35 Inter, system-ui, sans-serif; letter-spacing: -.015em; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; padding: 8px 0 16px; width: 100%; resize: vertical; transition: border-color .4s var(--ease) }
+.form input:focus, .form textarea:focus { outline: none; border-bottom-color: var(--ink) }
+.form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden }
+.send { display: flex; flex-wrap: wrap; gap: 24px; align-items: center }
+.send button { font: 400 13px Inter, system-ui, sans-serif; color: var(--bg); background: var(--ink); border: 1px solid var(--ink); border-radius: 0; padding: 0 40px; min-height: 48px; cursor: pointer; transition: opacity .3s }
+.send button:hover { opacity: .8 }
+.send button:disabled { opacity: .4; cursor: default }
+.send output { font-size: 13px }

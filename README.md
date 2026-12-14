@@ -19,5 +19,8 @@ npm run dev
 npm run build   # outputs dist/
 ```
 
+## Contact form
+`/contact` posts to the Pages Function `functions/api/contact.ts`, which checks the fields, drops bots through a hidden honeypot field, and forwards `{ name, email, message, sentAt, source }` as JSON to `CONTACT_FORWARD_URL`. Set that variable, and optionally `CONTACT_FORWARD_TOKEN` (sent as a Bearer token), under the Pages project's environment variables. Until it is set, the form says it isn't connected yet.
+
 ## Deploy (Cloudflare Pages)
 Connect the repo in Cloudflare Pages with build command `npm run build` and output directory `dist`, or run `npx wrangler pages deploy dist`.

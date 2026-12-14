@@ -2,9 +2,39 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Contact" nav="contact">
-  <section class="page-head wrap" style="min-height:100svh;align-content:center">
+  <section class="page-head wrap">
     <p class="label r">Contact</p>
     <h1 class="r"><a href="mailto:samsankhe@gmail.com">samsankhe@gmail.com</a></h1>
     <p class="r" style="color:var(--ink)">@samsankhe</p>
   </section>
+  <section class="wrap contact">
+    <p class="label r">Or write here</p>
+    <form id="contact" class="form" method="post" action="/api/contact">
+      <label class="r"><span>Name</span><input name="name" autocomplete="name" required maxlength="200" /></label>
+      <label class="r"><span>Email</span><input name="email" type="email" autocomplete="email" required maxlength="320" /></label>
+      <label class="r"><span>Message</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+      <div class="send r"><button type="submit">Send</button><output id="status" aria-live="polite"></output></div>
+    </form>
+  </section>
 </Base>
+<script>
+  const f = document.getElementById('contact') as HTMLFormElement;
+  const out = document.getElementById('status') as HTMLOutputElement;
+  const q = new URLSearchParams(location.search);
+  if (q.has('sent')) out.textContent = 'Thank you. Your message is on its way.';
+  if (q.has('error')) out.textContent = 'Something went wrong. Please email instead.';
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = f.querySelector('button')!;
+    btn.disabled = true;
+    out.textContent = 'Sending…';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { accept: 'application/json' } });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.ok) { f.reset(); out.textContent = 'Thank you. Your message is on its way.'; }
+      else out.textContent = j.error ?? 'Something went wrong. Please email instead.';
+    } catch { out.textContent = 'Something went wrong. Please email instead.'; }
+    btn.disabled = false;
+  });
+</script>
