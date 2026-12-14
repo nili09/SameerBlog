@@ -3,7 +3,7 @@ title: "AI and the Future of the Society, Economy and Work"
 date: 2023-10-24
 topics: ["AI", "Digital Transformation", "India", "Macroeconomics", "Startup Opportunities", "Tech Trends"]
 excerpt: "This discussion delves into the impact of artificial intelligence on the evolution of jobs and education, suggesting a shift in educational focus towards fostering creativity and critical thinking to prepare for future careers that may not yet exist."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714539786406-TN4CU2HIU9PQ8S3WR96H/AI+and+Future.png"
+hero: "/images/essays/ai-and-future-3c8225b6.webp"
 legacy: "https://sam33r.com/home/2024/5/1/ai-and-the-future-of-the-society-economy-and-work"
 ---
 

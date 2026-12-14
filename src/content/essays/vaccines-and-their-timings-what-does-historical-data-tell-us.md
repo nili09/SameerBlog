@@ -3,7 +3,7 @@ title: "Vaccines and their timings"
 subtitle: "What does historical data tell us?"
 date: 2020-09-07
 topics: []
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605083289796-N7AB6KKL9EDRF35SSL61/Vaccines.jpg"
+hero: "/images/essays/vaccines-b7284f87.webp"
 legacy: "https://sam33r.com/home/2020/11/11/vaccines-and-their-timings-what-does-historical-data-tell-us"
 ---
 
@@ -17,22 +17,22 @@ That doesn't mean that medicines were not effective or necessary. But modern med
 
        
 
-![TB.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605083043265-XN0SZ09VAIDV4OG9J2A6/TB.png)
+![TB.png](/images/essays/tb-152c3b63.webp)
 
           
 
      
 
-![Measles.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605083115793-3H9CD6BPXBUQI96JL0LU/Measles.png)
+![Measles.png](/images/essays/measles-60a36243.webp)
 
  
 
-![Scarlet Fever.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605083115143-U5BKEFENSHCUV4QRO1P1/Scarlet+Fever.png)
+![Scarlet Fever.png](/images/essays/scarlet-fever-fedee922.webp)
 
  
 
-![TB.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605083116589-IK3F5SODK1LQ6HW44PCM/TB.png)
+![TB.png](/images/essays/tb-4c7e5d7d.webp)
 
  
 
-![Typhoid.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605083116865-2L2686KO97E6PS05639E/Typhoid.png)
+![Typhoid.png](/images/essays/typhoid-cab38fb7.webp)

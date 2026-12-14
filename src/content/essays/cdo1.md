@@ -4,7 +4,7 @@ subtitle: "IoT Implementations - You can't test, calibrate and validate enough!"
 date: 2020-08-04
 topics: ["Digital Transformation"]
 excerpt: "You can’t spend enough time on calibration in IoT implementation. Budget for a good week or two for that post successful implementation."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1596552216331-Y64SVNWKBFXOML95UCBS/Calibrate+New.png"
+hero: "/images/essays/calibrate-new-344ae482.webp"
 legacy: "https://sam33r.com/home/cdo1"
 ---
 

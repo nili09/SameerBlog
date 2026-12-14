@@ -4,7 +4,7 @@ subtitle: "Revolutionizing Urban Planning"
 date: 2023-09-05
 topics: ["AI", "Construction Tech", "Digital Transformation", "India", "Startup Opportunities", "Tech Trends"]
 excerpt: "The blog discusses the transformative role of artificial intelligence (AI) in developing 3D digital twins, focusing on its application in geospatial technologies and urban planning. It details integrating AI algorithms and advanced technologies like LiDAR and photogrammetry, significantly enhancing the accuracy, efficiency, and scalability of creating detailed digital replicas of physical spaces."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714472784801-OFLI8FWE2RYSAOUSSG0P/AI+in+3D+Digital+Twin.png"
+hero: "/images/essays/ai-in-3d-digital-twin-ac21e879.webp"
 legacy: "https://sam33r.com/home/2024/4/30/ai-driven-3d-digital-twins-and-virtual-realities-revolutionizing-urban-planning"
 ---
 
@@ -48,7 +48,7 @@ AI is crucial in enhancing the accuracy and usability of 3D digital twins:
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/cbac182a-200d-459d-8f70-fbfa0fab57cd/AI+Tools.png)
+![](/images/essays/ai-tools-a8195945.webp)
 
           
 
@@ -112,7 +112,7 @@ The transformation of 2D satellite images into 3D digital twins involves several
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/cb9e1503-44f6-426f-9e8a-862d4ce98d2d/Gaussian.gif)
+![](/images/essays/gaussian-c8ae1c32.webp)
 
           
 
@@ -136,11 +136,11 @@ It is, therefore, analogous to triangle rasterization in computer graphics, whic
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/0a874482-1e4b-4673-b870-71c4aa10e1c9/triangle.png)
+![](/images/essays/triangle-bf81a889.webp)
 
              
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/3a139ed1-e5e4-4682-b620-dd7546f8e59a/single-gaussian.png)
+![](/images/essays/single-gaussian-670a6a98.webp)
 
           
 
@@ -206,7 +206,7 @@ NeRF (Neural Radiance Fields) emerged as a solution, offering superior rendering
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/c8345761-cd7e-4ba5-913e-f1cac5c6acd8/instantnerf_feat.gif)
+![](/images/essays/instantnerf-feat-f8975239.webp)
 
           
 

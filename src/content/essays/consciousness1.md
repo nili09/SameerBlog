@@ -4,7 +4,7 @@ subtitle: "Understanding Consciousness"
 date: 2020-06-15
 topics: ["Happiness", "mindfulness", "Psychology"]
 excerpt: "What is consciousness? A mind which is a flow of mental images + a sense of ‘self’. So now: 1. how are minds are put together in the brain, and 2. how selves are constructed?"
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1592243721588-GD0J45NTY0AL17ZPP993/Artificial-Consciousness.jpg"
+hero: "/images/essays/artificial-consciousness-503a8c60.webp"
 legacy: "https://sam33r.com/home/consciousness1"
 ---
 
@@ -64,7 +64,7 @@ Why should we bother about understanding all these:
 - How to enhance our happiness levels
        
 
-![Screenshot 2020-06-15 at 11.04.39 PM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1592242635760-LLFLR7ROABIYUXOWF32B/Screenshot+2020-06-15+at+11.04.39+PM.png)
+![Screenshot 2020-06-15 at 11.04.39 PM.png](/images/essays/screenshot-2020-06-15-at-11-04-39-pm-3b84c754.webp)
 
           
 

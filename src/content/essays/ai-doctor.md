@@ -3,7 +3,7 @@ title: "AI: Healing India's Healthcare"
 date: 2024-02-01
 topics: ["Digital Transformation", "AI"]
 excerpt: "The increasing shortage of healthcare workers globally, especially in India, underscores a pressing need to address critical healthcare disparities. India struggles to meet even basic WHO doctor-population ratio standards. AI could provide near-zero-cost medical advice and expand access to care, especially in underserved areas. This article provides an overview of the problem and some technical overview of the AI solutions."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714195942179-YXOTBN985ESRKO9D8N9J/AI+Doctor.png"
+hero: "/images/essays/ai-doctor-379011e4.webp"
 legacy: "https://sam33r.com/home/ai-doctor"
 ---
 

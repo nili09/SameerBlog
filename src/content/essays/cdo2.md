@@ -4,7 +4,7 @@ subtitle: "Biggest reasons why companies go wrong in IoT implementation?"
 date: 2020-08-08
 topics: ["Construction Tech", "Digital Transformation"]
 excerpt: "#DigitalTransformationPlayBook: Biggest reasons why companies go wrong in IoT implementations?"
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1596892609328-Z5KZYH73DVAUICQI2X4H/IoT+Construction+Safety.jpg"
+hero: "/images/essays/iot-construction-safety-431048bd.webp"
 legacy: "https://sam33r.com/home/cdo2"
 ---
 

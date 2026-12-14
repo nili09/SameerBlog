@@ -2,7 +2,7 @@
 title: "Netflix did what Blockbuster, HP &amp; Kodak couldn't. They transformed! - A lesson in Digital Transformation Culture"
 date: 2020-09-22
 topics: ["Digital Transformation", "e-commerce", "Tech Trends"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1600792316172-2485SEQVUSHFAQWAF7QU/Netflix+DVD.jpeg"
+hero: "/images/essays/netflix-dvd-26b2f1c5.webp"
 legacy: "https://sam33r.com/home/netflix-blockbuster"
 ---
 
@@ -36,7 +36,7 @@ Netflix introduced the monthly subscription concept in September 1999 and then d
 
        
 
-![Netflix old.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1600774366215-XTJQF12IT7PB00I26V3Y/Netflix+old.png)
+![Netflix old.png](/images/essays/netflix-old-ef883ad4.webp)
 
           
 
@@ -46,7 +46,7 @@ For some time, the company had considered offering movies online. Still, it was 
 
        
 
-![netflix old2.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1600774552453-TPUD1AFRMPNAZ7RCCT9P/netflix+old2.jpg)
+![netflix old2.jpg](/images/essays/netflix-old2-37ec2d76.webp)
 
           
 

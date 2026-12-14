@@ -4,7 +4,7 @@ subtitle: "Enhancing Sustainability and Productivity"
 date: 2023-10-04
 topics: ["AI", "India", "Tech Trends", "Startup Opportunities", "Macroeconomics", "Digital Transformation"]
 excerpt: "This article outlines a strategic plan for the Indian government to harness AI to improve agricultural productivity and sustainability. It details the establishment of AI Research and Innovation Centers in collaboration with agricultural universities and international institutes to focus on precision farming, pest control, and climate resilience. The plan emphasizes acquiring accurate data through local and remote technologies, promoting outcome-oriented research through agile practices, and fostering innovation by supporting startups in the agriculture sector."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714446862666-P8LXTKWBA1DP0YZON9LW/AI+IN+AGRICULTURE.png"
+hero: "/images/essays/ai-in-agriculture-7bff66de.webp"
 legacy: "https://sam33r.com/home/2024/4/29/gxws1fowkjzlntamnq8notc38xbwap"
 ---
 

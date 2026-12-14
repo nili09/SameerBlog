@@ -3,7 +3,7 @@ title: "DigitalTransformation"
 subtitle: "An idea for modular pre-fab construction company"
 date: 2020-06-14
 topics: []
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1601291507309-JLKQ9KDATQBUV7E0U2O9/lego+.jpg"
+hero: "/images/essays/lego-737591df.webp"
 legacy: "https://sam33r.com/home/2020/9/28/digitaltransformation-how-fast-can-a-building-be-constructed"
 ---
 
@@ -57,7 +57,7 @@ How to do it?
 
        
 
-![461 Dean.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1601291130885-ZO6CEPCC9GB7Q9BU9MWX/461+Dean.jpg)
+![461 Dean.jpg](/images/essays/461-dean-bf8e834f.webp)
 
           
 
@@ -71,7 +71,7 @@ FullStack Modular is to be a modular construction elder in the Design, Manufactu
 
         
 
-![Fullstack Modular Factory.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1601291221322-47RV6YIT4D64F5XMTWY9/Fullstack+Modular+Factory.jpg)
+![Fullstack Modular Factory.jpg](/images/essays/fullstack-modular-factory-64501c49.webp)
 
          
 

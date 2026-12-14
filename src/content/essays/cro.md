@@ -3,7 +3,7 @@ title: "Sameer's CRO Playbook"
 date: 2018-05-27
 topics: ["Sales", "CRO Playbook", "Management"]
 excerpt: "A Playbook to accelerate revenue growth. Marketing, Sales, Customer Success, automation tools, organizational structure etc."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529423404707-U8OSI8H7CKEKYZDGMDMJ/Screen+Shot+2018-06-19+at+9.19.09+PM.png"
+hero: "/images/essays/screen-shot-2018-06-19-at-9-19-09-pm-d56d62a4.webp"
 legacy: "https://sam33r.com/home/cro"
 ---
 
@@ -31,7 +31,7 @@ The way sustainable profitable growth is to:
 
        
 
-![Revenue and Building blocks.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528710749730-H8R6PYSKJI9P7QA34R8N/Revenue+and+Building+blocks.png)
+![Revenue and Building blocks.png](/images/essays/revenue-and-building-blocks-b74164c0.webp)
 
           
 
@@ -41,7 +41,7 @@ The customer experience deccides what price (average customer price or ACV) they
 
        
 
-![Revenue Equals to.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528708099497-UZTYG8WE93WQ6FGQ0CBP/Revenue+Equals+to.png)
+![Revenue Equals to.png](/images/essays/revenue-equals-to-3702f435.webp)
 
           
 
@@ -57,11 +57,11 @@ Now let's go a few layers deeper to see how each one of these numbers gets const
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528785240570-DANYFVCVRQU1PY5O8V3D/image-asset.png)
+![](/images/essays/image-asset-481db4cc.webp)
 
              
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528785262319-MW1JXT2ZUI033FJ3XX0Q/image-asset.png)
+![](/images/essays/image-asset-a9f6b521.webp)
 
           
 

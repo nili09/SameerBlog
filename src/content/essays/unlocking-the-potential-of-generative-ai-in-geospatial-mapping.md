@@ -3,11 +3,11 @@ title: "Unlocking the Potential of large language models (LLMs)"
 date: 2023-11-15
 topics: []
 excerpt: "By 2025, AI's integration into customer service is expected to significantly reduce the need for traditional call centers by using chatbots to handle and anticipate customer issues based on transaction histories. However, while AI is poised to enhance service efficiency, its deepest impacts on operations and customer interactions will likely unfold over the longer term. Here's some analysis and technical details on LLMs."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714708780801-2KNR2JAUYBNPCGVVKBGE/Picture1.png"
+hero: "/images/essays/picture1-64986728.webp"
 legacy: "https://sam33r.com/home/2024/5/3/unlocking-the-potential-of-generative-ai-in-geospatial-mapping"
 ---
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/f943244c-c0fe-4ba9-9113-8cd850ed732b/Picture1.png)
+![](/images/essays/picture1-da3699af.webp)
 
           
 
@@ -72,7 +72,7 @@ As we continue to explore and expand LLMs' capabilities, their potential to tran
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/caa4b94f-96e5-4334-b517-b6efe70ae7c4/Picture1.png)
+![](/images/essays/picture1-f3bb8a47.webp)
 
           
 
@@ -84,7 +84,7 @@ As we continue to explore and expand LLMs' capabilities, their potential to tran
 - **Providers and Tools:**  Indicates key providers like OpenAI, Microsoft, and platforms like Hugging Face that support model hosting and user interactions.
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/872b4c0a-7567-41f7-81b9-b0721be92192/Picture1.png)
+![](/images/essays/picture1-187d86da.webp)
 
           
 
@@ -105,7 +105,7 @@ As we continue to explore and expand LLMs' capabilities, their potential to tran
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/9dc0fbd2-8bb6-459a-9a65-933c6349e597/Picture1.png)
+![](/images/essays/picture1-f634a15f.webp)
 
           
 
@@ -150,7 +150,7 @@ Large Language Models, a cornerstone technology within Gen AI, are particularly 
 - **Educational Resources:**  Develop sophisticated AI-driven training modules to keep staff and clients well-informed about the latest geospatial technologies and methodologies.
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/d1133f6a-9d2c-4c51-ab7e-8a8ee6ae49db/Picture1.png)
+![](/images/essays/picture1-9ec07eed.webp)
 
           
 

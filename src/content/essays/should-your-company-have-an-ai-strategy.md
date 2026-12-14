@@ -3,7 +3,7 @@ title: "Should your Company Have an AI Strategy?"
 date: 2023-11-09
 topics: ["AI", "India", "Management", "Startup Opportunities", "Tech Trends"]
 excerpt: "This article discusses the necessity of an AI strategy for companies. It emphasizes that unlike previous technological hypes, AI, incredibly generative AI, offers a transformative potential that can fundamentally alter business operations and competitive landscapes across various industries. The piece advocates for a thoughtful integration of AI, tailored to enhance operational efficiency and innovation in a company-specific context."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714391332108-V7M9IEB3UAX0FNZRFHK3/Screenshot+2024-04-29+at+5.18.21%E2%80%AFPM.png"
+hero: "/images/essays/screenshot-2024-04-29-at-5-18-21-pm-4a05088a.webp"
 legacy: "https://sam33r.com/home/2024/4/29/should-your-company-have-an-ai-strategy"
 ---
 

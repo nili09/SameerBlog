@@ -2,7 +2,7 @@
 title: "Digify! - #DigitalTransformation for MSME and Platform play for #startups:"
 date: 2020-04-22
 topics: ["Digital Transformation", "Construction Tech", "China", "Startup Opportunities", "Tech Trends"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1604479113192-EJMYUH22G6W2ZJWO9VU3/Industry+4.0.jpg"
+hero: "/images/essays/industry-4-0-e785fd75.webp"
 legacy: "https://sam33r.com/home/2020/11/4/digify-digitaltransformation-for-msme-and-platform-play-for-startups"
 ---
 

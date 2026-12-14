@@ -4,7 +4,7 @@ subtitle: "How to start your journey?"
 date: 2019-02-02
 topics: ["Digital Transformation", "Construction Tech", "India", "Startup Opportunities", "Tech Trends"]
 excerpt: "Are we asking the right questions for disrupting the infrastructure/construction space?"
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1585982413134-017PZYTETYIRYLDZDM1M/Untitled-1-42.jpg"
+hero: "/images/essays/untitled-1-42-672aa710.webp"
 legacy: "https://sam33r.com/home/digital-howtostart"
 ---
 
@@ -144,12 +144,12 @@ Additional info:
 
 [Revolution](https://revolutionprecrafted.com/), a startup dedicated to pre-fab houses, condominiums, hotels, etc., is now a unicorn. Even Google has invested $300 million in offsite construction to produce homes for its employees. Offsite construction has an upside potential that traditional companies cannot ignore. But there are other reasons for companies to participate in the offsite market. Offsite is going to be highly disruptive to construction as a whole, and existing companies are at risk of losing a significant amount of value.       
 
-![Screenshot 2020-09-06 at 5.55.32 PM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1599395184440-X7AEULPI0Y4S10APS1NG/Screenshot+2020-09-06+at+5.55.32+PM.png)
+![Screenshot 2020-09-06 at 5.55.32 PM.png](/images/essays/screenshot-2020-09-06-at-5-55-32-pm-993c2490.webp)
 
           
 
 [Katerra](Building the Empire State Building in 40 days, from scratch?) (now defunc) asked the right questions!        
 
-![Infosys Phase 2 by Katerra.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1599411895797-8O6EEQ0GYH0H7FIB2MHC/Infosys+Phase+2+by+Katerra.png)
+![Infosys Phase 2 by Katerra.png](/images/essays/infosys-phase-2-by-katerra-5699aec1.webp)
 
           Ref for Asian Paints case study: https://www.amazon.in/gp/product/B06XXZ6C6S/ref=dbs_a_def_rwt_bibl_vppi_i2

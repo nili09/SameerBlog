@@ -4,7 +4,7 @@ subtitle: "Financial management tool for construction supply chain"
 date: 2020-01-18
 topics: ["Tech Trends", "Startup Opportunities", "Construction Tech", "Digital Transformation", "India"]
 excerpt: "Problem Statement: Constitution/Infra space cash flow crunch, working capital problems, receivables etc. An opportunity for startups to make a difference."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1579345875729-BWSK6NGQXT48T4CLCY3R/Screenshot+2020-01-18+at+4.40.14+PM.png"
+hero: "/images/essays/screenshot-2020-01-18-at-4-40-14-pm-f3e2e6e7.webp"
 legacy: "https://sam33r.com/home/2020/1/18/fin-mgmt-tool"
 ---
 

@@ -2,7 +2,7 @@
 title: "Sustainable Infrastructure Opportunities in India"
 date: 2021-03-22
 topics: []
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616376656471-E5HDFS07UV4SWR6IQXQM/wp2403907.jpg"
+hero: "/images/essays/wp2403907-9d2f7b52.webp"
 legacy: "https://sam33r.com/home/2021/3/22/sustainable-infrastructure-opportunities-in-india"
 ---
 
@@ -17,7 +17,7 @@ Human brains are well-tuned to address most of the first 3. It’s the 4th one t
 
        
 
-![This is what climate change looks like. This starving polar bear was spotted by National Geographic photographer Paul Nicklen on Somerset Island.](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1617014599706-OQ1EWLK8HG5EMXJJCXOL/Screenshot+2021-03-29+at+4.12.25+PM.png)
+![This is what climate change looks like. This starving polar bear was spotted by National Geographic photographer Paul Nicklen on Somerset Island.](/images/essays/screenshot-2021-03-29-at-4-12-25-pm-45132246.webp)
 
     
 
@@ -25,7 +25,7 @@ This is what climate change looks like. This starving polar bear was spotted by 
 
          
 
-![The impacts of&nbsp;climate change&nbsp;are hitting closer and closer to home. From the&nbsp;most named storms&nbsp;(30, as of November 18) of any Atlantic hurricane season on record to an unprecedented western wildfire season—including the largest&…](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1617014677627-36E6Y3J4FO060QHYSB3V/Screenshot+2021-03-29+at+4.14.17+PM.png)
+![The impacts of&nbsp;climate change&nbsp;are hitting closer and closer to home. From the&nbsp;most named storms&nbsp;(30, as of November 18) of any Atlantic hurricane season on record to an unprecedented western wildfire season—including the largest&…](/images/essays/screenshot-2021-03-29-at-4-14-17-pm-5ae2388b.webp)
 
     
 
@@ -33,7 +33,7 @@ The impacts of climate change are hitting closer and closer to home. From the mo
 
          
 
-![Climate change is already having a significant impact on ecosystems, economies and communities. Rising average temperatures do not simply mean balmier winters. Some regions will experience more extreme heat while others may cool slightly. Flooding, …](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1617014718080-1BS9M7AHUGFWF7BWYB6A/Screenshot+2021-03-29+at+4.15.08+PM.png)
+![Climate change is already having a significant impact on ecosystems, economies and communities. Rising average temperatures do not simply mean balmier winters. Some regions will experience more extreme heat while others may cool slightly. Flooding, …](/images/essays/screenshot-2021-03-29-at-4-15-08-pm-64dced54.webp)
 
     
 
@@ -63,7 +63,7 @@ Let’s look at the S more closely - a breakdown of all the human activities tha
 
        
 
-![﻿How much greenhouse gas is emitted by the things we do?&nbsp;Transport (planes, trucks, cargo ships): 16%﻿Plants &amp; Animals:   19%&nbsp;Electricity: 27%&nbsp;Infrastructure (cement, steel, plastic): 31%&nbsp;Air conditioning (heating, cooling, r…](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616842686310-YYS6OCFKGADRSVOJ8J57/Screenshot+2021-03-27+at+4.25.58+PM.png)
+![﻿How much greenhouse gas is emitted by the things we do?&nbsp;Transport (planes, trucks, cargo ships): 16%﻿Plants &amp; Animals:   19%&nbsp;Electricity: 27%&nbsp;Infrastructure (cement, steel, plastic): 31%&nbsp;Air conditioning (heating, cooling, r…](/images/essays/screenshot-2021-03-27-at-4-25-58-pm-3125bcf3.webp)
 
     
 
@@ -110,7 +110,7 @@ The **National Infrastructure Pipeline (NIP)**  is a group of social and economi
 - This report emphasizes the need for sustainability and provides statistics on all aspects of infra development goals. E.g. a snapshot below of the power sector KPI framework. This shall provide a good overview of any player trying to explore sustainable infrastructure development.
        
 
-![(Source: Ministry of Power, Ministry of New and Renewable Energy )](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616377579521-1KXF237NGVQS3U18VBDD/Screenshot+2021-03-22+at+7.14.50+AM.png)
+![(Source: Ministry of Power, Ministry of New and Renewable Energy )](/images/essays/screenshot-2021-03-22-at-7-14-50-am-44764b1c.webp)
 
     
 
@@ -137,7 +137,7 @@ The **National Infrastructure Pipeline (NIP)**  is a group of social and economi
 - The goverment has explicitly identified the opportinty in National Infrastructure Pipeline on the India Investment Grid website [https://indiainvestmentgrid.gov.in/.](https://indiainvestmentgrid.gov.in/.) Here’s a screenshot of the website …
        
 
-![Snapshot of oppotunities in sustaiable infrastructure development in India on India Investment Grid website - https://indiainvestmentgrid.gov.in/](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616378046458-WJXL5LYG3760O3UGJGW2/Screenshot+2021-03-22+at+7.22.11+AM.png)
+![Snapshot of oppotunities in sustaiable infrastructure development in India on India Investment Grid website - https://indiainvestmentgrid.gov.in/](/images/essays/screenshot-2021-03-22-at-7-22-11-am-1cb5a5e4.webp)
 
     
 
@@ -151,7 +151,7 @@ Infrastructure has created harmful social and environmental impacts, increase vu
 
        
 
-![Image 1: The direct and indirect roles of infrastructure in influencing the targets of the SDGs. a–f, Each goal is subdivided according to the number of targets, and each target has been assessed to establish direct or indirect influences from the p…](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616374594783-61XGDHAT40NDIFC6YGBA/Screenshot+2021-03-22+at+6.25.35+AM.png)
+![Image 1: The direct and indirect roles of infrastructure in influencing the targets of the SDGs. a–f, Each goal is subdivided according to the number of targets, and each target has been assessed to establish direct or indirect influences from the p…](/images/essays/screenshot-2021-03-22-at-6-25-35-am-55e2b8f0.webp)
 
     
 
@@ -159,7 +159,7 @@ Infrastructure has created harmful social and environmental impacts, increase vu
 
          
 
-![Image 2:  SDG infrastructure interdependencies. a, Counts of the number of different infrastructure sectors that influence the SDG targets (where 5 is the maximum) that are identified as being able to influence different targets of the SDGs. b, Coun…](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616374795486-2VNECIHNEIEXBDBRNVQU/Screenshot+2021-03-22+at+6.27.32+AM.png)
+![Image 2:  SDG infrastructure interdependencies. a, Counts of the number of different infrastructure sectors that influence the SDG targets (where 5 is the maximum) that are identified as being able to influence different targets of the SDGs. b, Coun…](/images/essays/screenshot-2021-03-22-at-6-27-32-am-658ab255.webp)
 
     
 
@@ -175,11 +175,11 @@ The concept of sustainable infrastructure refers to **equipment and systems that
 
        
 
-![Infographic_Infrastructure_Sustainability.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616375294429-P78W4R30VM28G34VZGJ8/Infographic_Infrastructure_Sustainability.jpg)
+![Infographic_Infrastructure_Sustainability.jpg](/images/essays/infographic-infrastructure-sustainability-6be271c7.webp)
 
              
 
-![Environmental.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1616375422394-CJ3UKA9D6E2CR6Q1Q4R6/Environmental.png)
+![Environmental.png](/images/essays/environmental-bfdcfeae.webp)
 
           
 

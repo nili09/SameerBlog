@@ -3,7 +3,7 @@ title: "AI: Navigating the Present and Shaping the Future"
 date: 2023-09-14
 topics: []
 excerpt: "We discuss various branches of AI, such as Machine Learning, Deep Learning, Natural Language Processing, and more. We delve into how these technologies not only enhance current corporate and governmental operations but also hold the potential to address some of society's most pressing challenges. The discussion extends to emerging AI fields like neuro-symbolic computing and probabilistic computing, emphasizing the importance of ethical considerations and effective governance to responsibly harness AI's full potential."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714717767558-AQXIR0IT5AW8VXQW74X3/AI+present+%26+future.png"
+hero: "/images/essays/ai-present-future-d4e5ef72.webp"
 legacy: "https://sam33r.com/home/2024/5/2/ai-overview"
 ---
 

@@ -4,7 +4,7 @@ subtitle: "For a Smarter, Greener Planet!"
 date: 2024-08-30
 topics: ["AI", "Digital Transformation", "India", "Startup Opportunities", "Tech Trends"]
 excerpt: "HVAC systems are crucial for building comfort but consume up to 60% of a commercial building's electricity, raising costs and environmental concerns. Integrating AI with IoT-enhanced HVAC systems offers a transformative solution by enabling smart data analysis, trend prediction, and automated adjustments, significantly improving energy efficiency and reducing costs without compromising comfort. The technical setup includes a network of sensors and actuators linked through an IoT gateway, facilitating dynamic control and real-time data utilization."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714357870198-CU1QV2U0NKAWLR1GMG38/AI+for+Energy+Mgmt+Title+1.png"
+hero: "/images/essays/ai-for-energy-mgmt-title-1-f9f7bf95.webp"
 legacy: "https://sam33r.com/home/ai-energy-management"
 ---
 
@@ -18,7 +18,7 @@ The architecture of IoT-enabled HVAC systems is comprised of a sophisticated net
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/935c2531-058d-4606-ab6e-0d21e1efd36c/AI+Energy+Mgmt+1.png)
+![](/images/essays/ai-energy-mgmt-1-306e7a98.webp)
 
           
 
@@ -80,7 +80,7 @@ The integration of AI in HVAC systems has led to a leap in operational efficienc
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/aea847bc-22f1-4341-aa7e-19b7115ca2aa/AI+Algo+in+Energy+Mgmt.png)
+![](/images/essays/ai-algo-in-energy-mgmt-338737f9.webp)
 
           
 

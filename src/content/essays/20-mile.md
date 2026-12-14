@@ -3,7 +3,7 @@ title: "Digital Transformation"
 subtitle: "Take small steps, for everyday, for a long time."
 date: 2018-08-13
 topics: ["CRO Playbook", "Management"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1534144033766-ZLYZWT4R0XTDYBOBE68A/Screen+Shot+2018-08-13+at+12.36.14+PM.png"
+hero: "/images/essays/screen-shot-2018-08-13-at-12-36-14-pm-814b0660.webp"
 legacy: "https://sam33r.com/home/20-mile"
 ---
 

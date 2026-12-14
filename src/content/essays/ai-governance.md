@@ -4,7 +4,7 @@ subtitle: "China's Strategic Integration of AI Across Public Sectors"
 date: 2023-10-18
 topics: ["AI", "China", "Digital Transformation", "India", "Macroeconomics", "Startup Opportunities", "Tech Trends"]
 excerpt: "The article discusses China's strategic implementation of AI across various public sectors to enhance governance and infrastructure, highlighting applications in surveillance, healthcare, education, defense, and urban development."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714460705388-X8087XLJA3K8T8TBRU7L/AI+China+Govt.png"
+hero: "/images/essays/ai-china-govt-00fcdfbf.webp"
 legacy: "https://sam33r.com/home/2024/4/30/hyatbjsez5tfpbx1as85btwzijyatt"
 ---
 

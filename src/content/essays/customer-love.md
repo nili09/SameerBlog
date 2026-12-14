@@ -2,7 +2,7 @@
 title: "Love is all you need! #CRO-PlayBook"
 date: 2018-06-12
 topics: ["CRO Playbook", "Sales", "Management", "Psychology"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529666557275-WD50FODQ0YXWIAC9GYLP/Screen+Shot+2018-06-22+at+4.49.51+PM.png"
+hero: "/images/essays/screen-shot-2018-06-22-at-4-49-51-pm-924b3051.webp"
 legacy: "https://sam33r.com/home/customer-love"
 ---
 
@@ -65,7 +65,7 @@ I’ll sum up my thoughts on customer love with this quote from the co-founder o
 
        
 
-![Brian-Chesky-750x421.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528799848153-RX1MK6W1FU5OCDW82W9L/Brian-Chesky-750x421.jpg)
+![Brian-Chesky-750x421.jpg](/images/essays/brian-chesky-750x421-fbf4c045.webp)
 
           
 
@@ -79,7 +79,7 @@ I am just going to quote Brian now on (This is part of his discussion with Reid 
 
        
 
-![download (4).jpeg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528800003598-5ANGRS6SFAAW09L8MGHX/download+%284%29.jpeg)
+![download (4).jpeg](/images/essays/download-4-8a7c7bbd.webp)
 
           
 
@@ -111,7 +111,7 @@ We call him back. We said, “Ricardo, we want to create the perfect trip to San
 
        
 
-![Screen+Shot+2018-05-27+at+9.26.38+AM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528802450916-MDOG3P9J3INTGQBRPP2K/Screen%2BShot%2B2018-05-27%2Bat%2B9.26.38%2BAM.png)
+![Screen+Shot+2018-05-27+at+9.26.38+AM.png](/images/essays/screen-shot-2018-05-27-at-9-26-38-am-f03a2c90.webp)
 
           
 
