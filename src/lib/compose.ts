@@ -1,3 +1,4 @@
+import { statSync } from 'node:fs';
 // Turns an essay's Markdown into a sequence of reading "moments".
 // The author's words are never removed or rewritten: paragraphs are only
 // split, regrouped, and short sentences are lifted (in place, in order)
@@ -9,7 +10,8 @@ export type Block =
   | { kind: 'quote'; html: string; cite?: string }
   | { kind: 'chapter'; title: string; n: number }
   | { kind: 'sub'; html: string }
-  | { kind: 'figure'; src: string; alt: string }
+  | { kind: 'figure'; src: string; alt: string; href?: string }
+  | { kind: 'linkout'; href: string; label: string }
   | { kind: 'list'; items: string[]; ordered: boolean; start: number }
   | { kind: 'rule' };
 
@@ -29,7 +31,7 @@ export function inline(md: string): string {
   s = s.replace(/\*\*([^*]+?)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[^*])\*([^*\n]+?)\*(?!\*)/g, '$1<em>$2</em>');
   s = s.replace(/\*{2,3}/g, ''); // markers orphaned when a sentence was lifted out
-  s = s.replace(/^#{1,6}\s+/, '');
+  s = s.replace(/^#{1,6}\s+/, '').replace(/\s-?#{1,6}\s+/g, ' ').replace(/\s#{1,6}$/, '');
   return s.replace(/\s+/g, ' ');
 }
 
@@ -67,7 +69,7 @@ const QUOTE = /^["“](.{20,360})["”](?:[,.]?\s*(?:[-–—]\s*|said\s+|says\s
 type Raw =
   | { t: 'p'; md: string }
   | { t: 'h'; level: number; md: string }
-  | { t: 'img'; src: string; alt: string }
+  | { t: 'img'; src: string; alt: string; href?: string }
   | { t: 'li'; items: string[]; ordered: boolean; start: number }
   | { t: 'bq'; md: string }
   | { t: 'hr' };
@@ -79,10 +81,10 @@ function tokenize(md: string): Raw[] {
     const h = c.match(/^(#{1,6})(?:\s+(.*))?$/s);
     if (h) { if (plain(h[2] ?? '')) out.push({ t: 'h', level: h[1].length, md: h[2] }); continue; }
     if (/^---+$/.test(c)) { out.push({ t: 'hr' }); continue; }
-    const imgs = [...c.matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)];
+    const imgs = [...c.matchAll(/(\[\s*)?!\[([^\]]*)\]\(([^)\s]+)\)(?:\s*\]\(([^)\s]+)\))?/g)];
     if (imgs.length) {
-      for (const m of imgs) out.push({ t: 'img', src: m[2], alt: decode(m[1]) });
-      const rest = c.replace(/!\[[^\]]*\]\([^)]*\)/g, '').trim();
+      for (const m of imgs) out.push({ t: 'img', src: m[3], alt: decode(m[2]), href: m[1] && m[4] ? m[4] : undefined });
+      const rest = c.replace(/(\[\s*)?!\[[^\]]*\]\([^)]*\)(?:\s*\]\([^)]*\))?/g, '').trim();
       if (plain(rest)) out.push({ t: 'p', md: rest });
       continue;
     }
@@ -124,6 +126,16 @@ export function accent(t: string): { text: string; key?: string } {
   return { text: t };
 }
 
+const isIcon = (src: string) => {
+  if (!src.startsWith('/')) return false;
+  try { return statSync(`public${src}`).size < 4096; } catch { return false; }
+};
+const siteName = (href: string) => {
+  const h = (() => { try { return new URL(href).hostname.replace(/^www\./, ''); } catch { return href; } })();
+  const known: Record<string, string> = { 'linkedin.com': 'LinkedIn', 'twitter.com': 'Twitter', 'x.com': 'X', 'github.com': 'GitHub', 'medium.com': 'Medium' };
+  return known[h] ?? h;
+};
+
 export function compose(md: string): Block[] {
   const raw = tokenize(md);
   // the top heading level becomes full-screen chapters, unless there are
@@ -161,7 +173,13 @@ export function compose(md: string): Block[] {
       continue;
     }
     if (r.t === 'hr') { flush(); blocks.push({ kind: 'rule' }); continue; }
-    if (r.t === 'img') { flush(); blocks.push({ kind: 'figure', src: r.src, alt: r.alt }); since = 0; continue; }
+    if (r.t === 'img') {
+      flush();
+      // a tiny linked image is a social icon: show it as a plain link instead
+      if (r.href && isIcon(r.src)) blocks.push({ kind: 'linkout', href: r.href, label: siteName(r.href) });
+      else blocks.push({ kind: 'figure', src: r.src, alt: r.alt, href: r.href });
+      since = 0; continue;
+    }
     if (r.t === 'li') { flush(); blocks.push({ kind: 'list', items: r.items.map(inline), ordered: r.ordered, start: r.start }); since = 0; continue; }
     if (r.t === 'bq') { flush(); blocks.push({ kind: 'quote', html: inline(r.md) }); since = 0; continue; }
 

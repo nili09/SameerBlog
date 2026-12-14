@@ -18,7 +18,9 @@ const caption = (alt: string) => !!alt && !/\.(png|jpe?g|gif|webp)$/i.test(alt) 
     case 'sub':
       return <h3 class="subhead r" set:html={b.html} />;
     case 'figure':
-      return <figure class="fig wrap"><img src={b.src} alt={b.alt} loading="lazy" decoding="async" />{caption(b.alt) && <figcaption>{b.alt}</figcaption>}</figure>;
+      return <figure class="fig wrap">{b.href ? <a href={b.href} rel="noopener" target="_blank"><img src={b.src} alt={b.alt} loading="lazy" decoding="async" /></a> : <img src={b.src} alt={b.alt} loading="lazy" decoding="async" />}{caption(b.alt) && <figcaption>{b.alt}</figcaption>}</figure>;
+    case 'linkout':
+      return <p class="linkout wrap r"><a href={b.href} rel="noopener" target="_blank">{b.label} ↗</a></p>;
     case 'list':
       return <ol class:list={['list-block', !b.ordered && 'bullets', b.items.some((i) => i.replace(/<[^>]+>/g, '').length > 140) && 'long']} start={b.start} style={`counter-reset:i ${b.start - 1}`}>{b.items.map((i) => <li class="r" set:html={i} />)}</ol>;
     case 'rule':
