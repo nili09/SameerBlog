@@ -18,4 +18,4 @@ Throughout my career, I’ve started three tech companies, and I’ve constantly
 
 I love outdoor sports. I grew up with no access to sports facilities in Mumbai, so it’s been fun living in a gated community now with a clubhouse. I love cricket, gave golf a shot when I was in San Francisco, and these days, I’m attempting lawn tennis and table tennis. I’m terrible at both, but I get a real kick out of chasing that ball around!
 
-     [![download (1).png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1526795624143-PHSOYCD32A29XEJCVYF9/download+%281%29.png)](https://www.linkedin.com/in/sameersankhe/)         [![Sameer 1 MB.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1517843256360-Z4K4SM62AZOMQ4HRWMXU/Sameer+1+MB.jpg)](https://www.linkedin.com/in/sameersankhe/)
+     [![download (1).png](/images/essays/download-1-6dc27290.webp)](https://www.linkedin.com/in/sameersankhe/)         [![Sameer 1 MB.jpg](/images/essays/sameer-1-mb-9eb44c3b.webp)](https://www.linkedin.com/in/sameersankhe/)

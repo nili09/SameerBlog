@@ -61,7 +61,7 @@ const lead = (md) => {
 };
 mkdirSync('src/content/pages', { recursive: true });
 for (const [path, name, title] of [['/about-us', 'about', 'About']]) {
-  const md = (pages[path] ?? '').trim();
+  const md = (pages[path] ?? '').trim().replace(/(!\[[^\]]*\]\()([^)\s]+)\)/g, (_m, a, u) => `${a}${localImage(u)})`);
   const { lead: l, rest } = lead(md);
   writeFileSync(`src/content/pages/${name}.md`, `---\ntitle: ${yaml(title)}\n${l ? `lead: ${yaml(l)}\n` : ''}---\n\n${rest}\n`);
 }
