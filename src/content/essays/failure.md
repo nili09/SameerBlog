@@ -2,7 +2,7 @@
 title: "Digital Transformation is about innovation which is about willingness to fail."
 date: 2020-09-24
 topics: []
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1600272486993-D1ZQJSUR1OTX20VITGBY/rocket+launch+failed.jpg"
+hero: "/images/essays/rocket-launch-failed-79855c1f.webp"
 legacy: "https://sam33r.com/home/failure"
 ---
 

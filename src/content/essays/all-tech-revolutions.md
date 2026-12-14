@@ -4,7 +4,7 @@ subtitle: "What Past Tech Revolutions Teach Us About AI's Future"
 date: 2023-12-28
 topics: []
 excerpt: "This article delves into the historical patterns and future trajectories of technological revolutions, offering actionable insights for CEOs on leveraging AI to enhance operational efficiencies and drive innovation. Discover how AI is reshaping industries and setting the foundation for the next generation of successful businesses."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714196319692-W4E8HDJC3XYB1CQXTEDR/Tech+Revolution.png"
+hero: "/images/essays/tech-revolution-12ce2550.webp"
 legacy: "https://sam33r.com/home/all-tech-revolutions"
 ---
 

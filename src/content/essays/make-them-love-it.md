@@ -3,7 +3,7 @@ title: "Make Them Love It! - An AI-Driven Digital Transformation Guide"
 date: 2025-04-27
 topics: []
 excerpt: "**Why This Book Matters** : Every year, I watch Indian companies invest billions in digital transformation, mostly automation. While this brings returns, it misses something crucial: creating bold, disruptive businesses from within. I'm not talking about incremental improvements—I'm talking about launching the next Zerodha, Zepto, or Zoho within your organization."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1745728136389-DRQBDSQ5DUIF4FOS357V/book+cover+%281%29.jpg"
+hero: "/images/essays/book-cover-1-9d47c759.webp"
 legacy: "https://sam33r.com/home/make-them-love-it"
 ---
 

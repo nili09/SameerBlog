@@ -3,7 +3,7 @@ title: "Apple Silicon"
 subtitle: "The genius of Tim Cook!"
 date: 2020-11-19
 topics: []
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1605781970865-GBZ93HV45A9UAR7EXNYA/Apple-Silicon-Mac.jpg"
+hero: "/images/essays/apple-silicon-mac-39c7a756.webp"
 legacy: "https://sam33r.com/home/2020/11/19/apple-silicon-the-genius-of-tim-cook"
 ---
 

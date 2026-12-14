@@ -2,7 +2,7 @@
 title: "Don't let the life pickpocket your happiness! #Mindfulness"
 date: 2018-06-23
 topics: ["mindfulness", "Psychology"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529755289329-4YN5XO0VL2GB8ZRI9J4X/Screen+Shot+2018-06-23+at+5.28.20+PM.png"
+hero: "/images/essays/screen-shot-2018-06-23-at-5-28-20-pm-4cf3db58.webp"
 legacy: "https://sam33r.com/home/pickpocket"
 ---
 

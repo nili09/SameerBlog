@@ -4,10 +4,10 @@
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fff, #0a0a0a);
+  --bg: light-dark(#fff, #161617);
   --ink: light-dark(#0a0a0a, #f2f2f2);
   --mute: light-dark(#8a8a8a, #7a7a7a);
-  --rule: light-dark(#e6e6e6, #222);
+  --rule: light-dark(#e6e6e6, #2a2a2b);
   --ease: cubic-bezier(.2, .7, .1, 1);
   --gut: clamp(20px, 5vw, 64px);
 }

@@ -2,7 +2,7 @@
 title: "Living Well: A Guide to Health, Happiness, and Longevity"
 date: 2024-12-25
 topics: ["Happiness", "mindfulness", "Psychology", "Tech Trends", "Health"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1735117664604-Z4J4EO6ISHDT2YBYOVJA/427F383B00000578-0-image-a-11_1500496239125.jpg"
+hero: "/images/essays/427f383b00000578-0-image-a-11-1500496239125-cb4ab538.webp"
 legacy: "https://sam33r.com/home/longevity"
 ---
 

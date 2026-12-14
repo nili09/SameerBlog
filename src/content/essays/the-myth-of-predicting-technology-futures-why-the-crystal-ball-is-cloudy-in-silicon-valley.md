@@ -3,7 +3,7 @@ title: "The Myth of Predicting Technology Futures"
 subtitle: "Why the Crystal Ball is Cloudy in Silicon Valley"
 date: 2024-03-15
 topics: []
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1713502042560-4JCCMT71CQS6KNLAO5WT/Crystal+Ball+is+Cloudy.png"
+hero: "/images/essays/crystal-ball-is-cloudy-0c96b2c3.webp"
 legacy: "https://sam33r.com/home/2024/4/19/the-myth-of-predicting-technology-futures-why-the-crystal-ball-is-cloudy-in-silicon-valley"
 ---
 

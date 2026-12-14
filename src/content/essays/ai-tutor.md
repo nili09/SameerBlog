@@ -4,7 +4,7 @@ subtitle: "Building a Smarter Future for India"
 date: 2023-12-13
 topics: ["AI", "Digital Transformation"]
 excerpt: "India's vast education system faces significant challenges, including high dropout rates and a skewed student-teacher ratio, particularly in rural and underserved areas. Artificial Intelligence (AI) presents an opportunity to revolutionize this system by personalizing learning, automating administrative tasks, and ensuring consistent educational quality across diverse regions."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1714203592693-6YVLDNLE6QR8WR4D0EBO/Screenshot+2024-04-27+at+1.05.49%E2%80%AFPM.png"
+hero: "/images/essays/screenshot-2024-04-27-at-1-05-49-pm-60c85e42.webp"
 legacy: "https://sam33r.com/home/ai-tutor"
 ---
 

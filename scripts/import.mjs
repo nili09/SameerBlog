@@ -6,6 +6,10 @@ import { join } from 'node:path';
 
 const src = process.argv[2] ?? 'archive/sam33r-archive.json';
 const { posts, pages } = JSON.parse(readFileSync(src, 'utf8'));
+// original image URL -> file in public/images/essays (see scripts/image-manifest.json)
+let images = {};
+try { images = JSON.parse(readFileSync('scripts/image-manifest.json', 'utf8')); } catch {}
+const localImage = (u) => (images[u] ? `/images/essays/${images[u]}` : u);
 const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const yaml = (s) => JSON.stringify(String(s ?? ''));
 
@@ -28,7 +32,7 @@ for (const p of posts) {
   used.add(slug);
 
   // the body sometimes repeats the title as its first line
-  let body = (p.body ?? '').trim();
+  let body = (p.body ?? '').trim().replace(/(!\[[^\]]*\]\()([^)\s]+)\)/g, (_m, a, u) => `${a}${localImage(u)})`);
   const first = body.split('\n')[0].replace(/^#+\s*/, '').replace(/[*_]/g, '').trim();
   if (first && p.title.startsWith(first)) body = body.split('\n').slice(1).join('\n').trim();
 
@@ -39,7 +43,7 @@ for (const p of posts) {
     `date: ${p.date}`,
     `topics: [${(p.categories ?? []).map(yaml).join(', ')}]`,
     p.excerpt && `excerpt: ${yaml(p.excerpt.replace(/\s+/g, ' ').trim())}`,
-    p.hero && `hero: ${yaml(p.hero)}`,
+    p.hero && `hero: ${yaml(localImage(p.hero))}`,
     `legacy: ${yaml(p.url)}`,
     '---',
   ].filter(Boolean).join('\n');
@@ -57,7 +61,7 @@ const lead = (md) => {
 };
 mkdirSync('src/content/pages', { recursive: true });
 for (const [path, name, title] of [['/about-us', 'about', 'About']]) {
-  const md = (pages[path] ?? '').trim();
+  const md = (pages[path] ?? '').trim().replace(/(!\[[^\]]*\]\()([^)\s]+)\)/g, (_m, a, u) => `${a}${localImage(u)})`);
   const { lead: l, rest } = lead(md);
   writeFileSync(`src/content/pages/${name}.md`, `---\ntitle: ${yaml(title)}\n${l ? `lead: ${yaml(l)}\n` : ''}---\n\n${rest}\n`);
 }

@@ -2,7 +2,7 @@
 title: "Best businesses to invest/start?"
 date: 2018-07-03
 topics: ["CRO Playbook", "e-commerce", "Tech Trends"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1530594523780-X719PVX8OM7KLNO7TLZM/Screen+Shot+2018-07-03+at+10.38.03+AM.png"
+hero: "/images/essays/screen-shot-2018-07-03-at-10-38-03-am-5921e90f.webp"
 legacy: "https://sam33r.com/home/besbiz"
 ---
 
@@ -10,7 +10,7 @@ One of the best businesses to invest/start is the one owning up the best distrib
 
        
 
-![Screen Shot 2018-07-03 at 9.39.24 AM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1530591059358-IQ684H08CRX05FR4R3W6/Screen+Shot+2018-07-03+at+9.39.24+AM.png)
+![Screen Shot 2018-07-03 at 9.39.24 AM.png](/images/essays/screen-shot-2018-07-03-at-9-39-24-am-c74edbec.webp)
 
           
 
@@ -18,11 +18,11 @@ This post was triggered by Amazon's acquisition of PillPack. Just in case you ha
 
        
 
-![so17-mitpillpack1.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1530593214858-KVXBKH6C66QC3FX0J0P7/so17-mitpillpack1.png)
+![so17-mitpillpack1.png](/images/essays/so17-mitpillpack1-21863c02.webp)
 
              
 
-![pillpack_dispenser_colors-TopArt.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1530593168257-FUFTIRJC0EK85XAWQJGQ/pillpack_dispenser_colors-TopArt.jpg)
+![pillpack_dispenser_colors-TopArt.jpg](/images/essays/pillpack-dispenser-colors-topart-2d151c6b.webp)
 
           
 

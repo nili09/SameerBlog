@@ -2,7 +2,7 @@
 title: "Turbo-charge sales. Shorten the sales cycle! #CRO-PlayBook"
 date: 2018-06-22
 topics: ["Management", "Sales", "CRO Playbook"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529668438883-L9XLPNMXZ54GJUN6GERE/Screen+Shot+2018-06-22+at+5.22.31+PM.png"
+hero: "/images/essays/screen-shot-2018-06-22-at-5-22-31-pm-23131864.webp"
 legacy: "https://sam33r.com/home/cycle"
 ---
 
@@ -47,7 +47,7 @@ For me, the improvement in the sales, marketing and customer success team happen
 - For a deal that eventually closed, we ended up doing two meetings for deals which didn't.
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1528388013966-R7HFFZQ15ZMZH0CCGLI7/image-asset.png)
+![](/images/essays/image-asset-3be829cd.webp)
 
           
 

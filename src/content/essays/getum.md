@@ -3,7 +3,7 @@ title: "Attack with the best formation"
 subtitle: "Structuring sales organization! #CRO-PlayBook"
 date: 2018-06-16
 topics: ["CRO Playbook", "India", "Management", "Sales", "Psychology"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529651194181-W6OI49F0U59K8CS02ADX/Screen+Shot+2018-06-22+at+12.32.29+PM.png"
+hero: "/images/essays/screen-shot-2018-06-22-at-12-32-29-pm-7d5accc0.webp"
 legacy: "https://sam33r.com/home/getum"
 ---
 
@@ -11,7 +11,7 @@ Our 'revenue' team used to be arranged into marketing, sales and customer succes
 
        
 
-![](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529065688992-LF9400BPXORHUU8Y9R9X/image-asset.png)
+![](/images/essays/image-asset-9617de84.webp)
 
           
 
@@ -37,7 +37,7 @@ So slowly I started reorganized my entire team into smaller sales capsules. Each
 
        
 
-![Screen Shot 2018-06-15 at 5.01.11 PM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529062345218-MNAWJJAGWVN8Y4XKB78H/Screen+Shot+2018-06-15+at+5.01.11+PM.png)
+![Screen Shot 2018-06-15 at 5.01.11 PM.png](/images/essays/screen-shot-2018-06-15-at-5-01-11-pm-a856491d.webp)
 
           
 
@@ -49,11 +49,11 @@ We base all our calculations on the revenue-structure below. We just proportion 
 
        
 
-![Screen Shot 2018-06-16 at 1.35.48 PM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529136384304-IE73FQT5Y2B2FQ88EIIU/Screen+Shot+2018-06-16+at+1.35.48+PM.png)
+![Screen Shot 2018-06-16 at 1.35.48 PM.png](/images/essays/screen-shot-2018-06-16-at-1-35-48-pm-d09f81f4.webp)
 
              
 
-![Screen Shot 2018-06-16 at 1.35.56 PM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529136416264-UG0NC1MKJI6DPQE34V4X/Screen+Shot+2018-06-16+at+1.35.56+PM.png)
+![Screen Shot 2018-06-16 at 1.35.56 PM.png](/images/essays/screen-shot-2018-06-16-at-1-35-56-pm-400159be.webp)
 
           
 
@@ -63,7 +63,7 @@ After about a year post the first ever sales capsule, I needed to launch a new s
 
        
 
-![Screen Shot 2018-06-22 at 10.07.13 AM.png](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1529642281404-ZZW5Z1DO2ELMFA76CFG2/Screen+Shot+2018-06-22+at+10.07.13+AM.png)
+![Screen Shot 2018-06-22 at 10.07.13 AM.png](/images/essays/screen-shot-2018-06-22-at-10-07-13-am-e7969f60.webp)
 
           
 

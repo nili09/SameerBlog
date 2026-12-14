@@ -3,7 +3,7 @@ title: "Transforming Happiness - The Science behind why babies laugh."
 date: 2020-06-06
 topics: []
 excerpt: "That wholehearted innocent laugh! No matter what mood you are in this sound of baby laughing is very likely to bring a smile to your face."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1591418975034-Y3IINAJWBR44PKE3B03W/baby+laugh.jpg"
+hero: "/images/essays/baby-laugh-b54af731.webp"
 legacy: "https://sam33r.com/home/baby-laugh"
 ---
 
@@ -28,11 +28,11 @@ Just a few lessons for us adults:
 - And if you are happy, you makes other happy and the virtuous cycle begins. So what do you want to be? A grumpy old man on the bus that makes you also grumpy. Or the laughing baby on the bus who bring smile to all those people on the bus?
        
 
-![grumpy-neighbor-farmers-christmas-ad.jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1591420997134-NJ2CGANTSSUDQ07RVTUJ/grumpy-neighbor-farmers-christmas-ad.jpg)
+![grumpy-neighbor-farmers-christmas-ad.jpg](/images/essays/grumpy-neighbor-farmers-christmas-ad-79c071b1.webp)
 
              
 
-![baby smile .jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1591421110670-Q4AHWXKCE1VIG8PQV5YK/baby+smile+.jpg)
+![baby smile .jpg](/images/essays/baby-smile-fe45aace.webp)
 
           
 

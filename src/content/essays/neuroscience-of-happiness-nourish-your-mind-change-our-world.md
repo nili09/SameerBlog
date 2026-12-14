@@ -3,7 +3,7 @@ title: "Neuroscience of Happiness - Nourish your mind, change our world."
 date: 2020-06-05
 topics: ["Macroeconomics", "mindfulness", "Psychology", "Happiness"]
 excerpt: "What mindsets drain our happiness? How to beat them?"
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1591371141549-20ECK46X87VC95VXEC3K/Happiness.jpg"
+hero: "/images/essays/happiness-d42df319.webp"
 legacy: "https://sam33r.com/home/2020/6/5/neuroscience-of-happiness-nourish-your-mind-change-our-world"
 ---
 

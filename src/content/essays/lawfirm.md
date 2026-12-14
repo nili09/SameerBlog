@@ -3,7 +3,7 @@ title: "Digital Transformation Case Study: Law Firm"
 date: 2024-02-21
 topics: ["Digital Transformation"]
 excerpt: "In late 2021, a prominent Indian law firm launched a digital transformation, initially focusing on automating internal workflows to improve efficiency. The approach, while practical, could benefit from a broader strategy that includes enhancing client experiences, utilizing advanced technology, and involving visionary leadership to maximize the transformation's impact. #LegalTech #DigitalTransformation"
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1713413029997-EK6XTULNQGTWKPAPCTO0/DX+at+Law+Firm.png"
+hero: "/images/essays/dx-at-law-firm-b43eded1.webp"
 legacy: "https://sam33r.com/home/lawfirm"
 ---
 

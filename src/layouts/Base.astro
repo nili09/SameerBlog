@@ -22,12 +22,12 @@ const links = [
   <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)" />
   <meta property="og:type" content={article ? 'article' : 'website'} />
   <meta property="og:title" content={title ?? SITE.title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
-  {image && <meta property="og:image" content={image} />}
+  {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
   <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
   <script is:inline>document.documentElement.classList.remove('no-js')</script>
 </head>

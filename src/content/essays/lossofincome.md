@@ -3,7 +3,7 @@ title: "'Hedge-against-loss-of-income' as a service"
 date: 2021-12-22
 topics: ["Digital Transformation", "Happiness", "India", "Macroeconomics", "Startup Opportunities", "Tech Trends"]
 excerpt: "I would love to help a startup/entrepreneur with angel investment."
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1640175347690-Y1NZG1AAMEKH4U6DJHQT/Screenshot+2021-12-22+at+5.44.35+PM.png"
+hero: "/images/essays/screenshot-2021-12-22-at-5-44-35-pm-71fd7eb8.webp"
 legacy: "https://sam33r.com/home/2021/6/22/lossofincome"
 ---
 

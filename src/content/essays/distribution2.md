@@ -3,7 +3,7 @@ title: "Digital space"
 subtitle: "Better distribution trumps better product"
 date: 2018-07-21
 topics: ["CRO Playbook", "e-commerce", "India", "Macroeconomics", "Management", "Mobile", "Sales", "Tech Trends"]
-hero: "https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1532185042081-TOI5I3X8YCLHA6TVAUAK/Screen+Shot+2018-07-21+at+8.25.19+PM.png"
+hero: "/images/essays/screen-shot-2018-07-21-at-8-25-19-pm-d269ebd9.webp"
 legacy: "https://sam33r.com/home/distribution2"
 ---
 
@@ -17,7 +17,7 @@ Let's look at the following statistics.
 
        
 
-![DiaiTLHWsAYAEEX (1).jpg](https://images.squarespace-cdn.com/content/v1/57402f7737013bfb815bfda0/1532175877389-BWVE5CK81BNSTLIEO2TK/DiaiTLHWsAYAEEX+%281%29.jpg)
+![DiaiTLHWsAYAEEX (1).jpg](/images/essays/diaitlhwsayaeex-1-c5c42913.webp)
 
           
 
