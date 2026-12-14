@@ -20,7 +20,7 @@ npm run build   # outputs dist/
 ```
 
 ## Contact form
-`/contact` posts to the Pages Function `functions/api/contact.ts`, which checks the fields, drops bots through a hidden honeypot field, and forwards `{ name, email, message, sentAt, source }` as JSON to `CONTACT_FORWARD_URL`. Set that variable, and optionally `CONTACT_FORWARD_TOKEN` (sent as a Bearer token), under the Pages project's environment variables. Until it is set, the form says it isn't connected yet.
+`/contact` posts to `/api/contact`, handled by the Worker in `worker/` (`worker/contact.ts`), which checks the fields, drops bots through a hidden honeypot field, and forwards `{ name, email, message, sentAt, source }` as JSON to `CONTACT_FORWARD_URL`. Set that variable, and optionally `CONTACT_FORWARD_TOKEN` (sent as a Bearer token), as variables of the Worker (Settings → Variables and secrets). To send messages to Gmail, point it at a Google Apps Script web app that calls `MailApp.sendEmail`. Until it is set, the form says it isn't connected yet.
 
-## Deploy (Cloudflare Pages)
-Connect the repo in Cloudflare Pages with build command `npm run build` and output directory `dist`, or run `npx wrangler pages deploy dist`.
+## Deploy (Cloudflare Workers)
+The site deploys as a Worker with static assets (`wrangler.jsonc`). It serves `dist/`, including `_redirects` and `_headers`, and runs the Worker only for `/api/*`. `npx wrangler deploy` builds the site first through `build.command`, so the Cloudflare Git integration needs no separate build command. The `name` in `wrangler.jsonc` must match the Worker's name in the Cloudflare dashboard.

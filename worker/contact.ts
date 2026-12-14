@@ -1,13 +1,13 @@
-// Cloudflare Pages Function: POST /api/contact
+// POST /api/contact
 // Validates the contact form and forwards it as JSON to CONTACT_FORWARD_URL
 // (any webhook: a mail service, a Worker, Zapier, Slack, ...). Set that
-// variable, and optionally CONTACT_FORWARD_TOKEN, in the Pages project settings.
-interface Env { CONTACT_FORWARD_URL?: string; CONTACT_FORWARD_TOKEN?: string }
+// variable, and optionally CONTACT_FORWARD_TOKEN, in the Worker's settings.
+export interface Env { CONTACT_FORWARD_URL?: string; CONTACT_FORWARD_TOKEN?: string; ASSETS: { fetch: (r: Request) => Promise<Response> } }
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 
-export const onRequestPost = async ({ request, env }: { request: Request; env: Env }) => {
+export const contact = async (request: Request, env: Env) => {
   const wantsJson = (request.headers.get('accept') ?? '').includes('application/json');
   const done = (ok: boolean, error?: string, status = ok ? 200 : 400) =>
     wantsJson ? json({ ok, error }, status) : Response.redirect(new URL(`/contact?${ok ? 'sent=1' : 'error=1'}`, request.url).toString(), 303);
