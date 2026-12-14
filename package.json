@@ -14,5 +14,8 @@
     "@astrojs/sitemap": "latest",
     "@fontsource/inter": "latest",
     "astro": "^7.5.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }

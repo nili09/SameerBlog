@@ -1,1 +1,1 @@
-{ "extends": "astro/tsconfigs/base", "exclude": ["dist", "functions"] }
+{ "extends": "astro/tsconfigs/base", "exclude": ["dist", "worker"] }
