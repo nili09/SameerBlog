@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import Moments from '../../components/Moments.astro';
+import { essays, longDate } from '../../lib/essays';
+import { compose, readingMinutes, plain } from '../../lib/compose';
+export async function getStaticPaths() {
+  const list = await essays();
+  return list.map((e, i) => ({ params: { slug: e.id }, props: { e, next: list[i + 1] ?? list[0] } }));
+}
+const { e, next } = Astro.props;
+const body = e.body ?? '';
+const blocks = compose(body);
+const desc = e.data.excerpt ? plain(e.data.excerpt).slice(0, 180) : plain(body).slice(0, 180);
+---
+<Base title={e.data.title} description={desc} nav="writing" image={e.data.hero} article>
+  <article>
+    <header class="essay-open wrap">
+      <h1 class="r">{e.data.title}</h1>
+      {e.data.subtitle && <p class="sub r">{e.data.subtitle}</p>}
+      <div class="meta r">
+        <time datetime={e.data.date.toISOString().slice(0, 10)}>{longDate(e.data.date)}</time>
+        <span>{readingMinutes(body)} min read</span>
+        {e.data.topics.slice(0, 3).map((t) => <span>{t}</span>)}
+      </div>
+    </header>
+    <Moments blocks={blocks} />
+  </article>
+  <section class="next wrap" slot="closing">
+    <a href={`/writing/${next.id}`}><span class="label r">Next essay</span><b class="r">{next.data.title}</b></a>
+  </section>
+</Base>

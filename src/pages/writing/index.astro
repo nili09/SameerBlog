@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import Rows from '../../components/Rows.astro';
+import Topics from '../../components/Topics.astro';
+import { essays } from '../../lib/essays';
+const list = await essays();
+---
+<Base title="Writing" nav="writing">
+  <section class="page-head wrap">
+    <h1 class="r">Writing</h1>
+    <p class="r">{list.length} essays, newest first.</p>
+  </section>
+  <section class="wrap" style="padding-bottom:24vh">
+    <Topics list={list} />
+    <Rows list={list} />
+  </section>
+</Base>

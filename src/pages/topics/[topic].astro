@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import Rows from '../../components/Rows.astro';
+import Topics from '../../components/Topics.astro';
+import { essays, topics } from '../../lib/essays';
+export async function getStaticPaths() {
+  const list = await essays();
+  return topics(list).map((t) => ({ params: { topic: t.slug }, props: { name: t.name, list } }));
+}
+const { name, list } = Astro.props;
+const here = list.filter((e) => e.data.topics.includes(name));
+---
+<Base title={name} nav="writing">
+  <section class="page-head wrap">
+    <h1 class="r">{name}</h1>
+    <p class="r">{here.length} {here.length === 1 ? 'essay' : 'essays'}.</p>
+  </section>
+  <section class="wrap" style="padding-bottom:24vh">
+    <Topics list={list} current={Astro.params.topic} />
+    <Rows list={here} />
+  </section>
+</Base>

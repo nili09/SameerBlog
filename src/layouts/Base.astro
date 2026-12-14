@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+import { SITE } from '../lib/site';
+interface Props { title?: string; description?: string; nav?: 'home' | 'writing' | 'about' | 'contact'; image?: string; article?: boolean }
+const { title, description = SITE.description, nav, image, article = false } = Astro.props;
+const full = title ? `${title} — ${SITE.name}` : SITE.title;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const links = [
+  { href: '/writing', label: 'Writing', key: 'writing' },
+  { href: '/about', label: 'About', key: 'about' },
+  { href: '/contact', label: 'Contact', key: 'contact' },
+];
+---
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{full}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <meta property="og:type" content={article ? 'article' : 'website'} />
+  <meta property="og:title" content={title ?? SITE.title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  {image && <meta property="og:image" content={image} />}
+  <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+  <script is:inline>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+  <div id="bar" aria-hidden="true"></div>
+  <header class="site-head">
+    <div class="wrap">
+      <a href="/" aria-current={nav === 'home' ? 'page' : undefined}>{SITE.name}</a>
+      <nav aria-label="Main">
+        {links.map((l) => <a href={l.href} aria-current={nav === l.key ? 'page' : undefined}>{l.label}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main id="top"><slot /></main>
+  <footer class="site-foot wrap">
+    <slot name="closing"><p class="r">A love for building new things.</p></slot>
+    <div class="fine">
+      <span>© {new Date().getFullYear()} {SITE.name}</span>
+      <nav aria-label="Footer"><a href="/writing">Writing</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/rss.xml">RSS</a></nav>
+    </div>
+  </footer>
+  <script src="../scripts/reveal.ts"></script>
+</body>
+</html>

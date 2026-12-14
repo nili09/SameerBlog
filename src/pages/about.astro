@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import Moments from '../components/Moments.astro';
+import { getEntry } from 'astro:content';
+import { compose } from '../lib/compose';
+const page = await getEntry('pages', 'about');
+if (!page) throw new Error('missing about page');
+---
+<Base title={page.data.title} nav="about">
+  <section class="page-head wrap">
+    <h1 class="r">{page.data.title}</h1>
+    {page.data.lead && <p class="r">{page.data.lead}</p>}
+  </section>
+  <Moments blocks={compose(page.body ?? '')} />
+</Base>

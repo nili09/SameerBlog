@@ -1,0 +1,14 @@
+---
+import { year, type Essay } from '../lib/essays';
+interface Props { list: Essay[] }
+const { list } = Astro.props;
+---
+<div class="rows">
+  {list.map((e) => (
+    <a class="row r" href={`/writing/${e.id}`}>
+      <span>{year(e.data.date)}</span>
+      <b>{e.data.title}</b>
+      <em>{e.data.topics[0] ?? ''}</em>
+    </a>
+  ))}
+</div>
