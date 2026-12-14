@@ -1,5 +1,5 @@
 ---
-title: "Netflix did what Blockbuster, HP &amp; Kodak couldn't. They transformed! - A lesson in Digital Transformation Culture"
+title: "Netflix did what Blockbuster, HP & Kodak couldn't. They transformed! - A lesson in Digital Transformation Culture"
 date: 2020-09-22
 topics: ["Digital Transformation", "e-commerce", "Tech Trends"]
 hero: "/images/essays/netflix-dvd-26b2f1c5.webp"

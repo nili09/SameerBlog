@@ -11,6 +11,7 @@ let images = {};
 try { images = JSON.parse(readFileSync('scripts/image-manifest.json', 'utf8')); } catch {}
 const localImage = (u) => (images[u] ? `/images/essays/${images[u]}` : u);
 const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const ent = (s) => String(s ?? '').replace(/&amp;/g, '&').replace(/&nbsp;|\u00a0/g, ' ').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
 const yaml = (s) => JSON.stringify(String(s ?? ''));
 
 const dir = 'src/content/essays';
@@ -22,7 +23,7 @@ const topics = new Set();
 const used = new Set();
 
 for (const p of posts) {
-  let title = p.title.replace(/\s+[-–—]\s+By Sameer Sankhe\s*$/i, '').trim();
+  let title = ent(p.title).replace(/\s+[-–—]\s+By Sameer Sankhe\s*$/i, '').trim();
   let subtitle = '';
   const m = title.match(/^(.{12,}?):\s+(.{12,})$/);
   if (m) { title = m[1]; subtitle = m[2]; }
@@ -42,7 +43,7 @@ for (const p of posts) {
     subtitle && `subtitle: ${yaml(subtitle)}`,
     `date: ${p.date}`,
     `topics: [${(p.categories ?? []).map(yaml).join(', ')}]`,
-    p.excerpt && `excerpt: ${yaml(p.excerpt.replace(/\s+/g, ' ').trim())}`,
+    p.excerpt && `excerpt: ${yaml(ent(p.excerpt).replace(/\s+/g, ' ').trim())}`,
     p.hero && `hero: ${yaml(localImage(p.hero))}`,
     `legacy: ${yaml(p.url)}`,
     '---',

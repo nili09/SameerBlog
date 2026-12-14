@@ -25,7 +25,7 @@ const desc = e.data.excerpt ? plain(e.data.excerpt).slice(0, 180) : plain(body).
     </header>
     <Moments blocks={blocks} />
   </article>
-  <section class="next wrap" slot="closing">
+  <section class="next wrap">
     <a href={`/writing/${next.id}`}><span class="label r">Next essay</span><b class="r">{next.data.title}</b></a>
   </section>
 </Base>
