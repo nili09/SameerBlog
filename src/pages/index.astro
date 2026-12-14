@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Rows from '../components/Rows.astro';
+import { essays } from '../lib/essays';
+const list = await essays();
+---
+<Base nav="home">
+  <section class="hero wrap">
+    <h1 class="r">A love for building new things. <strong>And a passion for solving real-world problems.</strong></h1>
+    <p class="r">Essays by Sameer Sankhe on AI, digital transformation, India, and living well.</p>
+    <div class="cue r" aria-hidden="true"><i></i>Scroll</div>
+  </section>
+  <section class="list wrap">
+    <p class="label r">Selected writing</p>
+    <Rows list={list.slice(0, 9)} />
+    <a class="more r" href="/writing">All {list.length} essays</a>
+  </section>
+</Base>

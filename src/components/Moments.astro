@@ -1,0 +1,25 @@
+---
+import type { Block } from '../lib/compose';
+interface Props { blocks: Block[] }
+const { blocks } = Astro.props;
+---
+{blocks.map((b) => {
+  switch (b.kind) {
+    case 'prose':
+      return <div class="prose">{b.paras.map((p) => <p class="r" set:html={p} />)}</div>;
+    case 'statement':
+      return <div class:list={['statement wrap', b.align, (b.text.length + (b.key?.length ?? 0)) > 90 && 'long']}><p class="w">{b.text}{b.key && <> <strong>{b.key}</strong></>}</p></div>;
+    case 'quote':
+      return <div class="quote wrap"><blockquote class="r"><span set:html={b.html} />{b.cite && <cite>{b.cite}</cite>}</blockquote></div>;
+    case 'chapter':
+      return <section class="chapter wrap"><span class="r">Part {b.n}</span><h2 class="r">{b.title}</h2></section>;
+    case 'sub':
+      return <h3 class="subhead r" set:html={b.html} />;
+    case 'figure':
+      return <figure class="fig wrap"><img src={b.src} alt={b.alt} loading="lazy" decoding="async" />{b.alt && <figcaption>{b.alt}</figcaption>}</figure>;
+    case 'list':
+      return <ol class:list={['list-block', !b.ordered && 'bullets']} start={b.start} style={`counter-reset:i ${b.start - 1}`}>{b.items.map((i) => <li class="r" set:html={i} />)}</ol>;
+    case 'rule':
+      return <div class="hr" aria-hidden="true" />;
+  }
+})}

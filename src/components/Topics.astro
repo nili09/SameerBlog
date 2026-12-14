@@ -1,0 +1,9 @@
+---
+import { topics, type Essay } from '../lib/essays';
+interface Props { list: Essay[]; current?: string }
+const { list, current } = Astro.props;
+---
+<nav class="topics r" aria-label="Topics">
+  <a href="/writing" aria-current={!current ? 'page' : undefined}>All</a>
+  {topics(list).map((t) => <a href={`/topics/${t.slug}`} aria-current={current === t.slug ? 'page' : undefined}>{t.name}</a>)}
+</nav>
